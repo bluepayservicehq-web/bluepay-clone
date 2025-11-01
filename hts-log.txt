@@ -1,0 +1,11 @@
+HTTrack3.49-6 launched on Sat, 01 Nov 2025 07:19:42 at https://bluepay2025-drab.vercel.app/
+(httrack https://bluepay2025-drab.vercel.app/ -O bluepay_clone )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+
+HTTrack Website Copier/3.49-6 mirror complete in 6 seconds : 5 links scanned, 4 files written (587680 bytes overall) [189436 bytes received at 31572 bytes/sec], 558364 bytes transferred using HTTP compression in 3 files, ratio 28%
+(No errors, 0 warnings, 0 messages)
